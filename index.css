@@ -1,0 +1,401 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* Navigation */
+
+header{
+    background:#003366;
+    padding:15px 40px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.nav-links a:hover,
+.active{
+    color:gold;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    padding:60px;
+    flex-wrap:wrap;
+}
+
+.hero-image img{
+    width:280px;
+    height:280px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #003366;
+}
+
+.hero-text{
+    max-width:550px;
+}
+
+.hero-text h1{
+    color:#003366;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero-text h2{
+    color:#444;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#003366;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:6px;
+}
+
+.btn:hover{
+    background:#0055aa;
+}
+
+/* Biography */
+
+.bio{
+    background:white;
+    width:85%;
+    margin:auto;
+    padding:40px;
+    border-radius:10px;
+    margin-bottom:40px;
+}
+
+.bio h2{
+    color:#003366;
+    margin-bottom:20px;
+}
+
+.bio p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Footer */
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.nav-links{
+    flex-direction:column;
+}
+
+.nav-links li{
+    margin:10px 0;
+}
+
+.hero-image img{
+    width:220px;
+    height:220px;
+}
+
+.hero-text h1{
+    font-size:30px;
+}
+
+}
+/* About Page */
+
+.bio h1{
+    text-align:center;
+    color:#003366;
+    margin-bottom:30px;
+}
+
+.skills{
+    margin-top:15px;
+    margin-left:25px;
+}
+
+.skills li{
+    margin:10px 0;
+    font-size:18px;
+}
+/* ===========================
+   PROJECTS PAGE
+=========================== */
+
+.projects{
+    width:90%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+.projects h1{
+    text-align:center;
+    color:#003366;
+    margin-bottom:15px;
+}
+
+.projects p{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.project-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.project-table th{
+    background:#003366;
+    color:white;
+    padding:15px;
+}
+
+.project-table td{
+    border:1px solid #ccc;
+    padding:15px;
+    text-align:center;
+}
+
+.project-table img{
+    width:180px;
+    height:110px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.project-table a{
+    text-decoration:none;
+    color:#003366;
+    font-weight:bold;
+}
+
+.project-table a:hover{
+    color:#0056b3;
+}
+
+/* Responsive Table */
+
+@media (max-width:768px){
+
+.project-table{
+    display:block;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+
+}
+/* ===========================
+   ACADEMIC PLANNER
+=========================== */
+
+.planner{
+    width:80%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+.planner h1{
+    text-align:center;
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.planner p{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.task-input{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.task-input input{
+    width:60%;
+    padding:12px;
+    font-size:16px;
+}
+
+.task-input button{
+    background:#003366;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.task-input button:hover{
+    background:#0056b3;
+}
+
+#taskList{
+    list-style:none;
+    margin-top:30px;
+}
+
+#taskList li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f4f4f4;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:5px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.task-buttons button{
+    margin-left:8px;
+    padding:8px 12px;
+    border:none;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+.completeBtn{
+    background:green;
+    color:white;
+}
+
+.deleteBtn{
+    background:red;
+    color:white;
+}
+/* ======================
+CONTACT PAGE
+====================== */
+
+.contact{
+
+width:70%;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+
+}
+
+.contact h1{
+
+text-align:center;
+color:#003366;
+
+}
+
+.contact p{
+
+text-align:center;
+margin-bottom:25px;
+
+}
+
+.contact label{
+
+display:block;
+margin-top:15px;
+font-weight:bold;
+
+}
+
+.contact input,
+.contact textarea{
+
+width:100%;
+padding:12px;
+margin-top:8px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:16px;
+
+}
+
+.contact button{
+
+margin-top:20px;
+background:#003366;
+color:white;
+border:none;
+padding:12px 20px;
+cursor:pointer;
+font-size:16px;
+border-radius:5px;
+
+}
+
+.contact button:hover{
+
+background:#0056b3;
+
+}
